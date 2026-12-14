@@ -1,0 +1,35 @@
+[
+    {
+        "name": "CATTEDRALE DI PALERMO",
+        "type": "Church",
+        "unesco": true,
+        "year": 1185,
+        "image": "images/cattedrale.png",
+        "description": "è il principale luogo di culto cattolico della città ed è inserita nel patrimonio UNESCO dell'itinerario arabo-normanno"
+    },
+    {
+        "name": "PALAZZO DELLA ZISA",
+        "type": "Palace",
+        "unesco": true,
+        "year": 1165,
+        "image": "images/Zisa.jpeg",
+        "description": "oggi sede del Museo d'Arte Islamica e parte del sito UNESCO della Palermo arabo-normanna"
+    },
+    {
+        "name": "TEATRO MASSIMO",
+        "type": "Theatre",
+        "unesco": false,
+        "year": 1897,
+        "image": "images/massimo.jpeg",
+        "description" : "è il più grande edificio teatrale lirico d'Italia e il terzo d'Europa"
+
+    },
+    {
+        "name": "SAN GIOVANNI DEGLI EREMITI",
+        "type": "Church",
+        "unesco": true,
+        "year": 1136,
+        "image": "images/SGEremiti.jpg",
+        "description": "è uno dei monumenti medievali più iconici di Palermo"
+    }
+]
